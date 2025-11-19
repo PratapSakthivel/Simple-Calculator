@@ -1,0 +1,45 @@
+body {
+    font-family: "Elms Sans", sans-serif;
+}
+
+.cal {
+    width: 250px;
+    background-color: black;
+    border-radius: 20px;
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+
+#cbutton,#btn1 {
+    background-color: #ff9200;
+}
+
+h1 {
+    color: white;
+}
+
+#display {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 0;
+    border-radius: 10px;
+    word-spacing: 1px;
+}
+
+.btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 0;
+    margin: 3.6px;
+    background-color: #2f2f2f;
+    color: white;
+    font-size: 25px;
+
+}
